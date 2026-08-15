@@ -26,7 +26,10 @@ RUN sed -i 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available
 RUN composer install --no-dev --optimize-autoloader
 
 # NPM dependencies install karo aur build karo
-RUN npm install && npm run build
+RUN npm install
+RUN npm run build
+RUN npm run dev
+
 
 # Permissions set karo
 RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cache
