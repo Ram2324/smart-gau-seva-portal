@@ -65,7 +65,7 @@
                     {{-- Map --}}
                     <div class="mb-4">
                         <label class="block font-medium text-sm text-gray-700 mb-1">Location (map par click karke pin lagayein)</label>
-                        <div id="map" style="height: 300px; border-radius: 8px;"></div>
+                        <div id="map" style="height: 250px; border-radius: 8px;" class="sm:!h-[300px]"></div>
                         <input type="hidden" name="latitude" id="latitude" required>
                         <input type="hidden" name="longitude" id="longitude" required>
                         <p class="text-sm text-gray-500 mt-1">Selected: <span id="coords">Koi location select nahi ki</span></p>
